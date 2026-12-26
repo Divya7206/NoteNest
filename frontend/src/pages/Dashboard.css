@@ -1,0 +1,164 @@
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f3f6fc;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+  color: #192b59;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.dashboard-user {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: #192b59;
+  font-weight: bold;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.stat-card h2 {
+  font-size: 32px;
+}
+
+.stat-card h3 {
+  color: #192b59;
+  margin: 15px 0 10px;
+}
+
+.stat-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.stat-card button {
+  background: #2864e8;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.stat-card button:hover {
+  background: #194dbd;
+}
+
+.recent-notes {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+.recent-notes h2 {
+  color: #192b59;
+  margin-bottom: 12px;
+}
+
+.recent-notes p {
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+}
+
+.recent-note-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recent-note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: #f5f8ff;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.recent-note-info h3 {
+  color: #243b64;
+  margin: 0 0 8px;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.recent-note-info span {
+  display: inline-block;
+  background: #e4edff;
+  color: #2862b5;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.recent-note-info p {
+  color: #64748b;
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+.recent-note-item button {
+  background: #326fd1;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.recent-note-item button:hover {
+  background: #2459ad;
+}
+
+@media (max-width: 600px) {
+  .recent-note-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
